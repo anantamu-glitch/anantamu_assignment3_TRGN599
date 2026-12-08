@@ -1,0 +1,33 @@
+# ESMFold (esmfold_v0) environment for USC CARC.
+# Versions follow the authors' repo: their environment.yml pins Python 3.7 / PyTorch 1.12 / CUDA 11.3,
+# and their README says Python <= 3.9. Python 3.10 is NOT supported by the authors' instructions.
+#
+# Create:   module load conda/25.11.0
+#           conda env create -p /scratch1/$USER/envs/esmfold_v0 -f environment.yml
+# Then run the three OpenFold lines at the bottom of this file (they cannot go in the yml:
+# OpenFold compiles CUDA code and needs CUDA_HOME/CC/CXX set first).
+name: esmfold_v0
+channels:
+  - pytorch
+  - nvidia/label/cuda-11.3.1      # UNVERIFIED channel name; provides an nvcc matching CUDA 11.3
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pytorch=1.12.1
+  - cudatoolkit=11.3
+  - cuda-nvcc                     # UNVERIFIED package name on that channel
+  - cuda-cudart-dev               # UNVERIFIED package name on that channel
+  - gxx_linux-64=9                # older gcc that CUDA 11.3's nvcc accepts
+  - pip
+  - pip:
+      - "numpy<2"                 # PyTorch 1.12 was built against NumPy 1.x
+      - fair-esm[esmfold]
+      - biopython
+      - biotite
+      - pandas<2.1
+      - "dllogger @ git+https://github.com/NVIDIA/dllogger.git"
+
+# After `conda activate /scratch1/$USER/envs/esmfold_v0`:
+#   export CUDA_HOME=$CONDA_PREFIX CC=$CONDA_PREFIX/bin/x86_64-conda-linux-gnu-gcc CXX=$CONDA_PREFIX/bin/x86_64-conda-linux-gnu-g++
+#   export TORCH_CUDA_ARCH_LIST="6.0;7.0;8.0;8.6"
+#   pip install 'openfold @ git+https://github.com/aqlaboratory/openfold.git@4b41059694619831a7db195b7e0988fc4ff3a307'

@@ -1,0 +1,232 @@
+Channels:
+ - conda-forge
+ - bioconda
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / done
+Solving environment: \ | done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 25.11.0
+    latest version: 26.10.0
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+## Package Plan ##
+
+  environment location: /scratch1/anantamu/envs/esmfold_v0
+
+  added / updated specs:
+    - python=3.9
+
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-20_gnu 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.11.20-hbd8a1cb_0 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.46.1-default_hbd61a6d_103 
+  libexpat           conda-forge/linux-64::libexpat-2.11.0-hd2095e1_0 
+  libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 
+  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_7 
+  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_7 
+  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 
+  libsqlite          conda-forge/linux-64::libsqlite-3.54.1-h0737f62_101 
+  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 
+  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 
+  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 
+  pip                conda-forge/noarch::pip-25.2-pyh8b19718_0 
+  python             conda-forge/linux-64::python-3.9.23-hc30ae73_0_cpython 
+  readline           conda-forge/linux-64::readline-8.3-hd6e31c0_1 
+  setuptools         conda-forge/noarch::setuptools-80.9.0-pyhff2d567_0 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  wheel              conda-forge/noarch::wheel-0.45.1-pyhd8ed1ab_1 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Verifying transaction: / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+Executing transaction: | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+#
+# To activate this environment, use
+#
+#     $ conda activate /scratch1/anantamu/envs/esmfold_v0
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+Channels:
+ - pytorch
+ - nvidia
+ - conda-forge
+ - bioconda
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | done
+Solving environment: - \ | done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 25.11.0
+    latest version: 26.10.0
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+## Package Plan ##
+
+  environment location: /scratch1/anantamu/envs/esmfold_v0
+
+  added / updated specs:
+    - cudatoolkit=11.3
+    - pytorch=1.12.1
+
+
+The following NEW packages will be INSTALLED:
+
+  blas               conda-forge/linux-64::blas-2.312-mkl 
+  blas-devel         conda-forge/linux-64::blas-devel-3.11.0-12_hcf00494_mkl 
+  cudatoolkit        nvidia/linux-64::cudatoolkit-11.3.1-ha36c431_9 
+  libblas            conda-forge/linux-64::libblas-3.11.0-12_h5875eb1_mkl 
+  libcblas           conda-forge/linux-64::libcblas-3.11.0-12_hfef963f_mkl 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-16.2.0-h69a702a_7 
+  libhwloc           conda-forge/linux-64::libhwloc-2.15.0-default_hd7c4d0c_1001 
+  libiconv           conda-forge/linux-64::libiconv-1.18-h0cb94f2_3 
+  liblapack          conda-forge/linux-64::liblapack-3.11.0-12_h5e43f62_mkl 
+  liblapacke         conda-forge/linux-64::liblapacke-3.11.0-12_hdba1596_mkl 
+  libstdcxx          conda-forge/linux-64::libstdcxx-16.2.0-h934c35e_7 
+  libstdcxx-ng       conda-forge/linux-64::libstdcxx-ng-16.2.0-hdf11a46_7 
+  libxml2            conda-forge/linux-64::libxml2-2.15.4-ha7a5771_2 
+  libxml2-16         conda-forge/linux-64::libxml2-16-2.15.4-hbdfff7e_2 
+  llvm-openmp        conda-forge/linux-64::llvm-openmp-23.1.7-h7148c6a_0 
+  mkl                conda-forge/linux-64::mkl-2026.1.0-hd2095e1_246 
+  mkl-devel          conda-forge/linux-64::mkl-devel-2026.1.0-h0fa7d54_246 
+  mkl-include        conda-forge/linux-64::mkl-include-2026.1.0-ha29393d_246 
+  pytorch            pytorch/linux-64::pytorch-1.12.1-py3.9_cuda11.3_cudnn8.3.2_0 
+  pytorch-mutex      pytorch/noarch::pytorch-mutex-1.0-cuda 
+  tbb                conda-forge/linux-64::tbb-2023.2.0-haa8c3ee_0 
+  tcm                conda-forge/linux-64::tcm-1.6.0-haa8c3ee_0 
+  typing_extensions  conda-forge/noarch::typing_extensions-4.14.1-pyhe01879c_0 
+
+The following packages will be REVISED:
+
+  _openmp_mutex                                  4.5-20_gnu --> 4.5-8_kmp_llvm 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: - \ | / - \ | / - \ | / - \ | / - done
+Verifying transaction: | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Executing transaction: / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | By downloading and using the CUDA Toolkit conda packages, you accept the terms and conditions of the CUDA End User License Agreement (EULA): https://docs.nvidia.com/cuda/eula/index.html
+
+/ - \ | / - \ | done
+Channels:
+ - nvidia/label/cuda-11.3.1
+ - conda-forge
+ - bioconda
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | / - \ done
+Solving environment: / - \ | failed
+
+LibMambaUnsatisfiableError: Encountered problems while solving:
+  - package cuda-cudart-dev-13.5.37-h393e864_0 requires cuda-cudart 13.5.37 h393e864_0, but none of the providers can be installed
+
+Could not solve for environment specs
+The following packages are incompatible
+└─ cuda-cudart-dev =* * is not installable because there are no viable options
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 h59595ed_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 h59595ed_2, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 h59595ed_5, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 h59595ed_6, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 hcb278e6_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 hd3aeb46_7, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.0.107 would require
+   │  └─ cuda-cudart ==12.0.107 hd3aeb46_8, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.1.105 would require
+   │  └─ cuda-cudart ==12.1.105 hd3aeb46_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.2.140 would require
+   │  └─ cuda-cudart ==12.2.140 hd3aeb46_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.3.101 would require
+   │  └─ cuda-cudart ==12.3.101 hd3aeb46_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.3.101 would require
+   │  └─ cuda-cudart ==12.3.101 hd3aeb46_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.4.127 would require
+   │  └─ cuda-cudart ==12.4.127 hd3aeb46_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.4.127 would require
+   │  └─ cuda-cudart ==12.4.127 hd3aeb46_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.4.127 would require
+   │  └─ cuda-cudart ==12.4.127 he02047a_2, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.4.99 would require
+   │  └─ cuda-cudart ==12.4.99 hd3aeb46_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.5.39 would require
+   │  └─ cuda-cudart ==12.5.39 he02047a_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.5.82 would require
+   │  └─ cuda-cudart ==12.5.82 he02047a_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.6.37 would require
+   │  └─ cuda-cudart ==12.6.37 he02047a_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.6.68 would require
+   │  └─ cuda-cudart ==12.6.68 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.6.77 would require
+   │  └─ cuda-cudart ==12.6.77 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.8.57 would require
+   │  └─ cuda-cudart ==12.8.57 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.8.57 would require
+   │  └─ cuda-cudart ==12.8.57 h5888daf_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.8.90 would require
+   │  └─ cuda-cudart ==12.8.90 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.8.90 would require
+   │  └─ cuda-cudart ==12.8.90 h5888daf_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.9.37 would require
+   │  └─ cuda-cudart ==12.9.37 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 12.9.79 would require
+   │  └─ cuda-cudart ==12.9.79 h5888daf_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.0.48 would require
+   │  └─ cuda-cudart ==13.0.48 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.0.48 would require
+   │  └─ cuda-cudart ==13.0.48 hecca717_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.0.88 would require
+   │  └─ cuda-cudart ==13.0.88 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.0.96 would require
+   │  └─ cuda-cudart ==13.0.96 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.1.80 would require
+   │  └─ cuda-cudart ==13.1.80 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.2.51 would require
+   │  └─ cuda-cudart ==13.2.51 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.2.75 would require
+   │  └─ cuda-cudart ==13.2.75 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.2.86 would require
+   │  └─ cuda-cudart ==13.2.86 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.3.29 would require
+   │  └─ cuda-cudart ==13.3.29 hecca717_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.4.49 would require
+   │  └─ cuda-cudart ==13.4.49 hd2095e1_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.4.92 would require
+   │  └─ cuda-cudart ==13.4.92 hd2095e1_0, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.4.92 would require
+   │  └─ cuda-cudart ==13.4.92 hd2095e1_1, which conflicts with any installable versions previously reported;
+   ├─ cuda-cudart-dev 13.5.37 would require
+   │  └─ cuda-cudart ==13.5.37 h393e864_0, which conflicts with any installable versions previously reported;
+   └─ cuda-cudart-dev [12.4.127|12.8.90|...|13.5.37] conflicts with any installable versions previously reported.
+

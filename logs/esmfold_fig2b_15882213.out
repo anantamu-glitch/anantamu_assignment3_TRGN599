@@ -1,0 +1,43 @@
+Mon Dec  7 13:03:44 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-32GB           On  |   00000000:3B:00.0 Off |                    0 |
+| N/A   27C    P0             25W /  250W |       0MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Some weights of EsmForProteinFolding were not initialized from the model checkpoint at facebook/esmfold_v1 and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+14/141 targets (fraction=0.1, seed=0)
+backend=hf_v1 gpu=Tesla V100-PCIE-32GB torch=2.5.1+cu121
+['7pce-A', 358, 0.9546, 1.49, 0.89, 19.2, 'ok']
+['7s8k-B', 282, 0.9513, 1.62, 0.88, 7.9, 'ok']
+['7uqv-D', 275, 0.9781, 0.98, 0.94, 7.5, 'ok']
+['7vil-A', 127, 0.9631, 0.83, 0.84, 1.7, 'ok']
+['7vqk-A', 199, 0.9747, 1.09, 0.96, 3.7, 'ok']
+['7w06-A', 292, 0.9486, 1.05, 0.93, 8.6, 'ok']
+['7wq5-A', 252, 0.7129, 3.61, 0.81, 6.0, 'ok']
+['7x8c-B', 70, 0.9665, 0.9, 0.95, 1.2, 'ok']
+['7y39-B', 139, 0.8831, 2.12, 0.84, 2.0, 'ok']
+['7y79-B', 208, 0.8604, 2.56, 0.75, 4.0, 'ok']
+['8a28-A', 382, 0.5649, 2.07, 0.8, 16.7, 'ok']
+['8ajp-A', 207, 0.9863, 0.63, 0.93, 4.0, 'ok']
+['8cwp-A', 354, 0.9564, 1.81, 0.85, 13.4, 'ok']
+['8d03-A', 70, 0.7002, 2.15, 0.61, 1.2, 'ok']
+
+n = 14 folded (0 OOM)
+mean TM-score   = 0.886   (paper Fig. 2B, CAMEO: 0.83)
+median TM-score = 0.953
+TM > 0.5        = 14/14
